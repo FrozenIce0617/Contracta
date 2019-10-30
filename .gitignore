@@ -62,3 +62,4 @@ amplify/backend/amplify-meta.json
 amplify/backend/awscloudformation
 aws-exports.js
 awsconfiguration.json
+config.bat
